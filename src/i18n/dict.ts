@@ -23,14 +23,14 @@ export const heroDict: Record<Lang, Record<string, string>> = {
     es: {
         title: "Hola, soy",
         subtitle: "Desarrollador Fullstack & Próximo Ingeniero en Sistemas",
-        sub: "Finalicé mis estudios de Ingeniería en Sistemas y planeo recibirme a mediados de año. Tengo más de 3 años creando aplicaciones web y mobile (React/Node/TS). Aprendiz rápido, adaptable, orientado a resultados. Recientemente comencé a aprender sobre el trabajo con flujos de agentes de IA.",
+        sub: "Finalicé el cursado de Ingeniería en Sistemas; me queda la tesis para recibirme. Tengo más de 4 años creando aplicaciones web y mobile (React/Node/TS). Aprendiz rápido, adaptable, orientado a resultados. Recientemente comencé a aprender sobre el trabajo con flujos de agentes de IA.",
         cta_hire: "Contactar",
         cta_github: "Ver GitHub",
     },
     en: {
         title: "Hello, I'm",
         subtitle: "Fullstack Developer & Next Information Systems Engineer",
-        sub: "I completed my studies in Information Systems Engineering and plan to graduate in mid-year. I have over 3 years of experience building web and mobile applications (React/Node/TS). Fast learner, adaptable, oriented to results. Recently started learning about working with AI agent flows.",
+        sub: "I completed the coursework in Information Systems Engineering; only the thesis remains. I have over 4 years of experience building web and mobile applications (React/Node/TS). Fast learner, adaptable, results-oriented. Recently started learning about working with AI agent flows.",
         cta_hire: "Contact me",
         cta_github: "View GitHub",
     },
@@ -59,7 +59,7 @@ export const aboutDict: Record<Lang, Record<string, string>> = {
         education_title: "Education",
         edu1_degree: "Systems Engineering",
         edu1_institution: "National Technological University",
-        edu1_period: "2019 - 2024",
+        edu1_period: "2017 - 2026",
         edu2_degree: "Full Stack Web Development",
         edu2_institution: "Platzi, Udemy, etc",
         edu2_period: "2021",
@@ -265,7 +265,7 @@ export const experienceDict: Record<Lang, Record<string, string>> = {
         exp1_kpi4: "Tiempos de entrega optimizados",
         // Experiencia 2
         exp2_position: "Frontend & Mobile / Fullstack & Mobile",
-        exp2_period: "feb 2024 – nov 2025",
+        exp2_period: "feb 2022 – presente",
         exp2_resp1: "Dos apps: móvil (React Native) y web (ReactJS).",
         exp2_resp2: "Responsive + componentes reutilizables.",
         exp2_resp3: "Requerimientos y prototipos en Figma.",
@@ -306,7 +306,7 @@ export const experienceDict: Record<Lang, Record<string, string>> = {
         exp1_kpi4: "Delivery times optimized",
         // Experience 2
         exp2_position: "Frontend & Mobile / Fullstack & Mobile",
-        exp2_period: "Feb 2024 – Nov 2025",
+        exp2_period: "Feb 2022 – Present",
         exp2_resp1: "Two apps: mobile (React Native) and web (ReactJS).",
         exp2_resp2: "Responsive + reusable components.",
         exp2_resp3: "Requirements and prototypes in Figma.",
